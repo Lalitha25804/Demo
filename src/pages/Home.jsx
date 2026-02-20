@@ -45,7 +45,10 @@ const students = [{"id":1,"firstName":"Emily","lastName":"Johnson","maidenName":
                 <th className="px-4 py-2 border">Blood Group</th>
                 <th className="px-4 py-2 border">Height</th>
                 <th className="px-4 py-2 border">Weight</th>
+                
+                <th className="px-4 py-2 border">Hair colour</th>
                 <th className="px-4 py-2 border">Profile</th>
+
               </tr>
             </thead>
 
@@ -64,6 +67,8 @@ const students = [{"id":1,"firstName":"Emily","lastName":"Johnson","maidenName":
                   <td className="px-4 py-2 border">{student.bloodGroup}</td>
                   <td className="px-4 py-2 border">{student.height}</td>
                   <td className="px-4 py-2 border">{student.weight}</td>
+                  <td className="px-4 py-2 border">{student.hair.color}</td>
+               
                   <td className="px-4 py-2 border">
                     <img
                       src={student.image}
